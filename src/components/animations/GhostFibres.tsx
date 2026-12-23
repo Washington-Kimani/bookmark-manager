@@ -1,4 +1,5 @@
 import { useEffect, useRef, type FC } from "react";
+// @ts-expect-error: No types available for ogl package
 import { Mesh, Program, Renderer, Triangle } from "ogl";
 
 const hexToRgb = (hex: string): [number, number, number] => {

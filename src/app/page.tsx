@@ -1,6 +1,5 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -106,11 +105,10 @@ const faqs = [
 ];
 
 export default function Home() {
-  const router = useRouter();
   const { isAuthenticated } = useAuth();
 
   const goToBookmarks = () => {
-    router.push(isAuthenticated ? "/bookmarks" : "/login");
+    window.location.assign(isAuthenticated ? "/bookmarks" : "/login");
   };
 
   return (
